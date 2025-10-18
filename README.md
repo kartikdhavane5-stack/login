@@ -3,10 +3,10 @@
 Modern login ➜ dashboard flow demonstrating component structure, state management, validation, error handling, routing, dark mode, and an error boundary. No external APIs; uses local state and mock credentials.
 
 ### Tech
-- React 19 (no TypeScript)
+- React 19 
 - React Router 6
 - Tailwind CSS 4
-- Parcel 2 (no Vite)
+- Parcel 2 
 
 ### Features
 - Login page: email + password with validation, loading state, and failure errors
